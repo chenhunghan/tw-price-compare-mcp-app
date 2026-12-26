@@ -1,6 +1,6 @@
 {
   "name": "tw-price-compare-mcp-app",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
   "description": "MCP server for comparing prices in Taiwan: ask Claude, ChatGPT or another AI assistant what something costs at momo, PChome, Coupang, Costco and 12 more shops, through BigGo's index and PChome's search. Unofficial: not made or approved by BigGo, PChome or any shop. 用 AI 助理比價。Runs on your own computer or your own Cloudflare Worker.",
   "keywords": [
